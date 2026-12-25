@@ -45,9 +45,9 @@ async function stopCamera() {
     if(!isCameraOn) return;
     try {
         await scanner.stop();
+        isCameraOn = false;
         scanner.clear();
         resetResult();
-        isCameraOn = false;
     } catch(e) {
         setResult(undefined, "error");
         console.error(e);
