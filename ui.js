@@ -6,6 +6,10 @@ const classEl = getElement("#result .class");
 const statusEl = getElement("#result .status");
 
 function showStudent(student) {
+    if(!student) {
+        nameEl.textContent = "-";
+        classEl.textContent = "-";
+    }
     nameEl.textContent = student.nama;
     classEl.textContent = student.kelas;
 }

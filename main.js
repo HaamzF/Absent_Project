@@ -59,3 +59,7 @@ const stopEl = getElement("#stop");
 
 startEl.addEventListener("click",startCamera);
 stopEl.addEventListener("click", stopCamera);
+
+if ("serviceWorker" in navigator) {
+    navigator.serviceWorker.register("./sw.js");
+}

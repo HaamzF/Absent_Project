@@ -10,4 +10,4 @@ export const STATUS = {
 
 export const scanIntervalMs = 3000;
 
-export const apiUrl = "https://script.google.com/macros/s/AKfycbxtrFjX4OgxQk3APBB2ZxZ-sMeyaNPqoF2MfJH0YtV6QCOF6VWHWS7pwduXYd_5BwbBIA/exec?nisn=";
+export const apiUrl = "https://script.google.com/macros/s/AKfycbwR19eeheKDyCsE3PKt5UDhaGxKMF9OBMnF-9aehb42S6GOZUKfl4oUWrFeF1-z1IjG/exec?nisn=";
