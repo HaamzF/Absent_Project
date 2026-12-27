@@ -26,7 +26,7 @@ export function setResult(student, status) {
 }
 
 export function resetResult() {
-    nameEl.textContent = "Name";
-    classEl.textContent = "Class";
+    nameEl.textContent = "Nama";
+    classEl.textContent = "Kelas";
     showStatus("default");
 }
